@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Ubuntu Paws Animal Shelter — Base Stylesheet
+   Colour palette: forest green #2E7D32, warm amber #F4A261, off-white #FAFAF7
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    color: #333333;
+    background-color: #FAFAF7;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #2E7D32;
+}
+
+/* ---- Header & navigation ---- */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #2E7D32;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #2E7D32;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.main-nav ul li {
+    margin-left: 1.5rem;
+}
+
+.main-nav ul li:first-child {
+    margin-left: 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+}
+
+.main-nav a.active,
+.main-nav a:hover {
+    color: #F4A261;
+}
+
+/* ---- Hero section ---- */
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #DCEEDC;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.6rem;
+    background-color: #F4A261;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* ---- Card grid ---- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* ---- Generic content sections ---- */
+.page-intro, .intro, .history, .mission-vision, .team,
+.service-list, .enquiry-form, .contact-form, .locations, .map-placeholder {
+    padding: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.service {
+    margin-bottom: 1.5rem;
+}
+
+/* ---- Forms ---- */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-width: 500px;
+}
+
+form label {
+    font-weight: 600;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 0.6rem;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+form button {
+    align-self: flex-start;
+    padding: 0.7rem 1.4rem;
+    background-color: #2E7D32;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ---- Locations ---- */
+.locations {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.location {
+    flex: 1;
+    min-width: 220px;
+}
+
+.map-placeholder {
+    text-align: center;
+    color: #777777;
+    font-style: italic;
+}
+
+/* ---- Footer ---- */
+.site-footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    font-size: 0.85rem;
+    margin-top: 2rem;
+}
